@@ -33,14 +33,7 @@ I study how AI coding agents behave in the wild — agentic pull requests, why t
 → [More writing & talks](https://mabujadallah.github.io/media.html)
 
 ### 🛠️ Tools I work with
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+Python, DuckDB, pandas, Hugging Face, Kotlin, Android, JavaScript, GitHub Actions
 
 ### 🔗 Connect
 [![Portfolio](https://img.shields.io/badge/Portfolio-mabujadallah.github.io-0969DA?style=for-the-badge&logo=githubpages&logoColor=white)](https://mabujadallah.github.io/)
@@ -50,7 +43,3 @@ I study how AI coding agents behave in the wild — agentic pull requests, why t
 [![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@mabujadallah)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@mabujadallah)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-6800-0481)
-
-### 📈 GitHub stats
-![Mahmoud's GitHub stats](https://github-readme-stats.vercel.app/api?username=mabujadallah&show_icons=true&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mabujadallah&layout=compact&hide_border=true)
